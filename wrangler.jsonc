@@ -1,0 +1,6 @@
+{
+  // Static files only. "name" must match the Worker in Cloudflare.
+  "name": "dry-pond-7f5f",
+  "compatibility_date": "2026-12-28",
+  "assets": { "directory": "./site" }
+}

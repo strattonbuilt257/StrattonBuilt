@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stratton Home Inspections</title>
+<meta name="description" content="Home inspections for east Wichita and nearby towns, from the roof to the crawl space. Call or text Stratton at (316) 339-4302.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Goldman:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#10203c;--blue:#0f3a80;--deep:#0a2a60;--red:#c2202c;--band:#eaf0fa;--line:#b9c8e2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Goldman,Archivo,Arial,sans-serif;color:var(--blue);margin:0;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:20px;font-weight:400;line-height:1.25}
+p{margin:0;max-width:60ch}a{color:inherit}img{display:block;max-width:100%;height:auto}
+a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+.band{padding-block:clamp(44px,6vw,80px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border-radius:4px;font-weight:700;text-decoration:none;background:var(--red);color:#fff;white-space:nowrap}
+.btn:hover{background:#9c1621}.btn.alt{background:var(--blue)}.btn.alt:hover{background:var(--deep)}
+
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;gap:24px;min-height:72px}
+.logo{margin-right:auto;flex:none}.logo img{width:clamp(132px,38vw,172px)}
+header nav{display:flex;gap:22px}header nav a{text-decoration:none;font-weight:600;padding:10px 0}nav a:hover{text-decoration:underline}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:stretch}
+.hero .say{display:grid;align-content:center;gap:18px;padding:clamp(28px,4vw,56px) clamp(24px,4vw,64px) clamp(28px,4vw,56px) max(16px,4vw,calc((100vw - 1240px)/2 + 4vw))}
+.hero .sky{width:min(100%,460px)}
+.hero p{font-size:19px}
+.hero .me{width:100%;height:100%;max-height:620px;object-fit:cover;object-position:50% 20%}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+
+.checks{background:var(--blue);color:#fff}.checks h2,.checks h3{color:#fff}
+.checks .lead{margin-top:14px}
+.checks ul{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 44px}
+.checks li{border-top:1px solid #6f8fc6;padding:18px 0 22px}.checks li p{margin-top:5px}
+
+.eye{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(26px,5vw,72px);align-items:center}
+.eye img{width:100%;aspect-ratio:1;object-fit:cover}
+.eye p{margin-top:16px}.eye .from{font-size:15px}
+
+.steps{background:var(--band)}
+.steps ol{margin:32px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 44px}
+.steps li p{margin-top:8px}.steps h3{padding-top:14px;border-top:4px solid var(--red)}
+
+.limits{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(20px,5vw,72px)}
+.limits p+p{margin-top:14px}
+.area{background:var(--band)}
+.area .in{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(20px,5vw,72px)}.area p{margin-top:14px}
+.towns{list-style:none;margin:0;padding:0;columns:2;column-gap:32px;font:400 clamp(20px,2.6vw,28px)/1.2 Goldman,Archivo,sans-serif;color:var(--blue)}
+.towns li{padding:9px 0;break-inside:avoid}
+
+.review blockquote{margin:22px 0 0}.review blockquote p{font-size:clamp(20px,2.4vw,26px);line-height:1.45;max-width:46ch}
+.review .stars{color:var(--red);font-size:26px;letter-spacing:.12em}.review .by{font-weight:700;margin-top:14px}.review .note{margin-top:14px}
+.call{background:var(--red);color:#fff}.call h2{color:#fff}
+.call a:focus-visible{outline-color:#fff}
+.num{display:inline-block;font:700 clamp(34px,8vw,72px)/1.1 Goldman,Archivo,sans-serif;text-decoration:none;margin:18px 0 14px;white-space:nowrap}
+footer .in{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:36px;padding-block:clamp(36px,5vw,60px) 28px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+footer .mark{display:block;width:min(100%,280px)}footer .mark img+img{width:86%;margin:10px auto 0}
+.motto{color:var(--red);font-weight:600;margin-top:16px}
+footer h3{color:var(--red);margin-bottom:8px}footer nav a{display:block;padding:10px 0}
+.end{grid-column:1/-1;font-size:15px}
+@media(max-width:860px){header nav{display:none}.checks ul{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){
+.hero,.eye,.steps ol,.limits,.area .in,footer .in{grid-template-columns:minmax(0,1fr)}
+.hero .say{padding:22px 16px 24px}.hero .me{aspect-ratio:1.1;height:auto}.hero .btn{flex:1 1 auto}}
+@media(max-width:480px){.checks ul{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<a class="logo" href="#top"><img src="name.png" alt="Stratton Home Inspections" width="868" height="168"></a>
+<nav aria-label="Main"><a href="#checks">What I check</a><a href="#steps">How it works</a><a href="#area">Service area</a></nav>
+<a class="btn" href="tel:+13163394302">Call Stratton</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+<div class="say">
+<img class="sky" src="skyline.png" alt="Wichita skyline and rooftops with a magnifying glass over one house" width="980" height="258">
+<h1>Know the house before you buy it</h1>
+<p>I'm Stratton. I look over the house from the roof to the crawl space and tell you in plain words what I find.</p>
+<div class="cta"><a class="btn" href="tel:+13163394302">Call (316) 339-4302</a><a class="btn alt" href="sms:+13163394302">Text me</a></div>
+</div>
+<img class="me" src="stratton.jpg" alt="Stratton in a white hard hat and safety glasses on a job site" width="991" height="1000">
+</section>
+
+<section class="band checks" id="checks"><div class="in">
+<h2>What I check</h2>
+<p class="lead">Everything I can see and safely get to.</p>
+<ul>
+<li><h3>Roof</h3><p>Covering, flashing, vents, gutters and downspouts.</p></li>
+<li><h3>Outside</h3><p>Siding, trim, decks, steps, walks and how the ground drains.</p></li>
+<li><h3>Foundation and structure</h3><p>Basement or crawl space, and signs of movement or water.</p></li>
+<li><h3>Electrical</h3><p>Service, main panel, breakers, and outlets and switches.</p></li>
+<li><h3>Plumbing</h3><p>Shutoffs, supply and drain lines, fixtures and the water heater.</p></li>
+<li><h3>Heating and cooling</h3><p>Furnace and air conditioner, run from the normal controls.</p></li>
+<li><h3>Attic</h3><p>Insulation, ventilation and the underside of the roof.</p></li>
+<li><h3>Inside</h3><p>Walls, ceilings, floors, stairs, railings, doors and windows.</p></li>
+<li><h3>Fireplace</h3><p>The parts of the fireplace and chimney that can be seen.</p></li>
+</ul>
+</div></section>
+
+<section class="band"><div class="in eye">
+<img src="walk-before.jpg" alt="Downspout emptying onto bare dirt beside a block foundation" width="401" height="401" loading="lazy">
+<div>
+<h2>Small things that turn into big ones</h2>
+<p>Look at this downspout. It empties right beside the foundation, onto bare dirt. Water that soaks in there can end up in a basement or crawl space.</p>
+<p>It's easy to walk past on a showing. It's the kind of thing I'm there to point out.</p>
+<p class="from">Photo from a Stratton Built job, taken before the drainage was fixed.</p>
+</div>
+</div></section>
+
+<section class="band steps" id="steps"><div class="in">
+<h2>How it works</h2>
+<ol>
+<li><h3>Call or text</h3><p>Send the address, roughly how old and how big the house is, and the date you need answers by.</p></li>
+<li><h3>I inspect the house</h3><p>Come along if you can. It's easier to understand a problem when you're standing in front of it.</p></li>
+<li><h3>You get a written report</h3><p>It lists what I found and what needs attention. Call me with questions after you've read it.</p></li>
+</ol>
+<p style="margin-top:28px">When you call, you might get me or my AI operator. Don't be alarmed if you get the operator. Just carry on and tell it what you need.</p>
+</div></section>
+
+<section class="band"><div class="in limits">
+<h2>What an inspection doesn't cover</h2>
+<div>
+<p>A home inspection is a visual check on the day. I don't open up walls, and I can't see what's hidden behind them.</p>
+<p>It isn't a building code inspection, and it doesn't test for mold, radon, asbestos, lead paint or termites. Those take their own specialists.</p>
+</div>
+</div></section>
+
+<section class="band area" id="area"><div class="in">
+<div><h2>East Wichita and the towns around it</h2><p>Not sure if you're in range? Text me the address and I'll tell you.</p></div>
+<ul class="towns"><li>East Wichita</li><li>Andover</li><li>Bel Aire</li><li>Kechi</li><li>Augusta</li><li>Rose Hill</li><li>Derby</li><li>Benton</li></ul>
+</div></section>
+
+<section class="band review" id="review"><div class="in">
+<h2>From a Stratton Built customer</h2>
+<p class="note">This review is for a Stratton Built job, not an inspection. Stratton Built is my handyman business.</p>
+<blockquote><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+<p>“His work quality was top-notch—everything was done cleanly, safely, and right the first time. He was punctual, courteous, and thoroughly professional from start to finish, and the pricing was a great value for the level of workmanship.”</p></blockquote>
+<p class="by">Jonathan T., Thumbtack</p>
+</div></section>
+
+<section class="band call" id="contact"><div class="in">
+<h2>Found a house? Let's look it over</h2>
+<a class="num" href="tel:+13163394302">(316) 339-4302</a>
+<p>Call, or text the address and the date you need it done.</p>
+</div></section>
+</main>
+
+<footer><div class="in">
+<div><a class="mark" href="#top"><img src="skyline.png" alt="" width="980" height="258"><img src="name.png" alt="Stratton Home Inspections" width="868" height="168"></a>
+<p class="motto">Inspect. Inform. Protect.</p></div>
+<nav aria-label="Explore"><h3>Explore</h3><a href="#checks">What I check</a><a href="#steps">How it works</a><a href="#area">Service area</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Stratton Legacy"><h3>Stratton Legacy</h3><a href="../">Stratton Built, handyman work</a><a href="sms:+13163394302">Text (316) 339-4302</a></nav>
+<p class="end">Stratton Home Inspections, Wichita, Kansas. Part of <a href="../legacy/" style="text-decoration:underline">Stratton Legacy</a>.</p>
+</div></footer>
+</body>
+</html>
